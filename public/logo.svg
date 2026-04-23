@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" role="img" aria-label="Megalink System">
+  <defs>
+    <linearGradient id="swoosh" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ff8a3d"/>
+      <stop offset="50%" stop-color="#f26522"/>
+      <stop offset="100%" stop-color="#d94f12"/>
+    </linearGradient>
+  </defs>
+  <path d="M8 28 Q 80 2 160 18 T 312 14 Q 230 22 160 30 T 8 38 Z" fill="url(#swoosh)"/>
+  <text x="10" y="62" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#ffffff" letter-spacing="-1">Megalink</text>
+  <text x="202" y="62" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff" letter-spacing="0.5">System</text>
+</svg>
